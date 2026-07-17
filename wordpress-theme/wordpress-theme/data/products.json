@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Nexora Commerce Pro",
+    "category": "E-commerce",
+    "description": "A full store experience with custom checkout and conversion optimization.",
+    "tags": ["shopify", "store", "commerce"]
+  },
+  {
+    "name": "Nexora CMS Suite",
+    "category": "Web Development",
+    "description": "A fast, secure website built to showcase your brand and scale with traffic.",
+    "tags": ["website", "performance", "content"]
+  },
+  {
+    "name": "Nexora Brand Booster",
+    "category": "Design",
+    "description": "Brand identity, UI/UX design, and visual storytelling to elevate your image.",
+    "tags": ["design", "branding", "ux"]
+  },
+  {
+    "name": "Nexora Growth Engine",
+    "category": "Digital Marketing",
+    "description": "SEO, paid campaigns, and analytics to increase traffic and customer acquisition.",
+    "tags": ["seo", "ads", "analytics"]
+  },
+  {
+    "name": "Nexora Support Plan",
+    "category": "Support",
+    "description": "24/7 maintenance, updates, and rapid-response technical support.",
+    "tags": ["support", "maintenance", "service"]
+  },
+  {
+    "name": "Nexora Product Launch",
+    "category": "Strategy",
+    "description": "Go-to-market planning, product storytelling, and launch execution support.",
+    "tags": ["strategy", "launch", "planning"]
+  }
+]
